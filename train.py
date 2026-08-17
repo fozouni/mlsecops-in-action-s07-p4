@@ -23,3 +23,5 @@ with open("model.safetensors", "w") as f:
 print("\nTraining completed successfully!")
 print("Model saved as → model.safetensors")
 print("=" * 50)
+
+# second hi
